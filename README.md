@@ -1,12 +1,13 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+SC&weight=600&size=20&duration=3000&pause=1000&color=F4ACB7&center=true&vCenter=true&multiline=false&repeat=true&width=640&height=42&lines=茶菊+%2F+bainiao0706;静かにコードを書く日系ノート" alt="Typing SVG" />
+  <h2>茶菊 / bainiao0706</h2>
+  <p><sub>静かにコードを書く日系ノート</sub></p>
 </div>
 
 <br/>
 
 <div align="center">
   <a href="https://ifdian.net/a/bainiao0706">
-    <img src="https://img.shields.io/badge/爱发电-支持茶菊-946CE6?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMyAyTDQgMTRoN2wtMSAxMCA5LTEyaC03bDEtMTB6Ii8+PC9zdmc+" alt="爱发电" />
+    <img src="https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-%E6%94%AF%E6%8C%81%E8%8C%B6%E8%8F%8A-946CE6?style=for-the-badge" alt="爱发电" />
   </a>
 </div>
 
