@@ -1,55 +1,50 @@
-<!-- 樱花飘落动态 SVG 横幅 -->
-<div align="center">
-  <svg width="100%" height="210" viewBox="0 0 900 210" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-      <linearGradient id="sakuraSky" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#1b263b" />
-        <stop offset="55%" stop-color="#3a506b" />
-        <stop offset="100%" stop-color="#f4acb7" />
-      </linearGradient>
-    </defs>
-    <rect width="900" height="210" rx="14" fill="url(#sakuraSky)" />
+<!-- 飘落樱花花瓣 1 -->
+<g transform="translate(120, -15)">
+  <ellipse cx="0" cy="0" rx="7" ry="4" fill="#ffd6e0" opacity="0.9">
+    <animateTransform attributeName="transform" type="translate" values="0,0; 35,235" dur="7s" repeatCount="indefinite" />
+    <animateTransform attributeName="transform" additive="sum" type="rotate" values="0; 360" dur="4s" repeatCount="indefinite" />
+  </ellipse>
+</g>
 
-    <!-- 飘落樱花花瓣 1 -->
-    <g transform="translate(120, -15)">
-      <ellipse cx="0" cy="0" rx="7" ry="4" fill="#ffd6e0" opacity="0.9">
-        <animateTransform attributeName="transform" type="translate" values="0,0; 35,235" dur="7s" repeatCount="indefinite" />
-        <animateTransform attributeName="transform" additive="sum" type="rotate" values="0; 360" dur="4s" repeatCount="indefinite" />
-      </ellipse>
-    </g>
+<!-- 飘落樱花花瓣 2 -->
+<g transform="translate(270, -25)">
+  <ellipse cx="0" cy="0" rx="6" ry="3.5" fill="#ffcad4" opacity="0.85">
+    <animateTransform attributeName="transform" type="translate" values="0,0; -30,245" dur="8.5s" begin="1.2s" repeatCount="indefinite" />
+    <animateTransform attributeName="transform" additive="sum" type="rotate" values="45; 405" dur="5s" repeatCount="indefinite" />
+  </ellipse>
+</g>
 
-    <!-- 飘落樱花花瓣 2 -->
-    <g transform="translate(270, -25)">
-      <ellipse cx="0" cy="0" rx="6" ry="3.5" fill="#ffcad4" opacity="0.85">
-        <animateTransform attributeName="transform" type="translate" values="0,0; -30,245" dur="8.5s" begin="1.2s" repeatCount="indefinite" />
-        <animateTransform attributeName="transform" additive="sum" type="rotate" values="45; 405" dur="5s" repeatCount="indefinite" />
-      </ellipse>
-    </g>
+<!-- 飘落樱花花瓣 3 -->
+<g transform="translate(450, -20)">
+  <ellipse cx="0" cy="0" rx="7.5" ry="4" fill="#ffe5ec" opacity="0.9">
+    <animateTransform attributeName="transform" type="translate" values="0,0; 45,240" dur="6.8s" begin="2.4s" repeatCount="indefinite" />
+    <animateTransform attributeName="transform" additive="sum" type="rotate" values="15; 375" dur="3.8s" repeatCount="indefinite" />
+  </ellipse>
+</g>
 
-    <!-- 飘落樱花花瓣 3 -->
-    <g transform="translate(450, -20)">
-      <ellipse cx="0" cy="0" rx="7.5" ry="4" fill="#ffe5ec" opacity="0.9">
-        <animateTransform attributeName="transform" type="translate" values="0,0; 45,240" dur="6.8s" begin="2.4s" repeatCount="indefinite" />
-        <animateTransform attributeName="transform" additive="sum" type="rotate" values="15; 375" dur="3.8s" repeatCount="indefinite" />
-      </ellipse>
-    </g>
+<!-- 飘落樱花花瓣 4 -->
+<g transform="translate(640, -30)">
+  <ellipse cx="0" cy="0" rx="6.5" ry="3.8" fill="#ffc2d1" opacity="0.85">
+    <animateTransform attributeName="transform" type="translate" values="0,0; -25,250" dur="9s" begin="0.7s" repeatCount="indefinite" />
+    <animateTransform attributeName="transform" additive="sum" type="rotate" values="90; 450" dur="4.6s" repeatCount="indefinite" />
+  </ellipse>
+</g>
 
-    <!-- 飘落樱花花瓣 4 -->
-    <g transform="translate(640, -30)">
-      <ellipse cx="0" cy="0" rx="6.5" ry="3.8" fill="#ffc2d1" opacity="0.85">
-        <animateTransform attributeName="transform" type="translate" values="0,0; -25,250" dur="9s" begin="0.7s" repeatCount="indefinite" />
-        <animateTransform attributeName="transform" additive="sum" type="rotate" values="90; 450" dur="4.6s" repeatCount="indefinite" />
-      </ellipse>
-    </g>
+<!-- 飘落樱花花瓣 5 -->
+<g transform="translate(790, -18)">
+  <ellipse cx="0" cy="0" rx="7" ry="4" fill="#ffd6e0" opacity="0.9">
+    <animateTransform attributeName="transform" type="translate" values="0,0; -40,238" dur="7.6s" begin="3.1s" repeatCount="indefinite" />
+    <animateTransform attributeName="transform" additive="sum" type="rotate" values="30; 390" dur="4.2s" repeatCount="indefinite" />
+  </ellipse>
+</g>
 
-    <!-- 飘落樱花花瓣 5 -->
-    <g transform="translate(790, -18)">
-      <ellipse cx="0" cy="0" rx="7" ry="4" fill="#ffd6e0" opacity="0.9">
-        <animateTransform attributeName="transform" type="translate" values="0,0; -40,238" dur="7.6s" begin="3.1s" repeatCount="indefinite" />
-        <animateTransform attributeName="transform" additive="sum" type="rotate" values="30; 390" dur="4.2s" repeatCount="indefinite" />
-      </ellipse>
-    </g>
-
+<!-- 标题文字 -->
+<text x="450" y="96" text-anchor="middle" fill="#fff8f0" font-size="38" font-weight="bold" letter-spacing="3">
+  茶菊 | bainiao0706
+</text>
+<text x="450" y="134" text-anchor="middle" fill="#ffe5ec" font-size="16" letter-spacing="2">
+  🌸 樱花飘落时的代码与日系日常 🌸
+</text>
     <!-- 标题文字 -->
     <text x="450" y="96" text-anchor="middle" fill="#fff8f0" font-size="38" font-weight="bold" letter-spacing="3">
       茶菊 | bainiao0706
